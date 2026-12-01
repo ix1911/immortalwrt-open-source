@@ -1,1 +1,1 @@
-# immortalwrt-OS
+# immortalwrt-開源韌體
